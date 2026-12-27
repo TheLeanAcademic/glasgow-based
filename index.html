@@ -31,11 +31,6 @@ em{display:inline-block;font:italic 1.14em Georgia,'Times New Roman',serif;lette
 .term-menu button{width:100%;justify-content:center;padding:10px 14px;font:italic 18px Georgia,'Times New Roman',serif;letter-spacing:-.025em;white-space:nowrap}
 .term-menu button:hover,.term-menu button:focus-visible{background:#101010;color:white}
 canvas{position:absolute;bottom:0;width:100%;height:39%;display:block}
-#control{gap:14px}
-#icon{border:1px solid #999;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
-#control:hover #icon{border-color:white}
-#icon:before{content:"";width:4px;height:10px;border-inline:2px solid white}
-.stopped #icon:before{width:0;height:0;border:6px solid transparent;border-left:9px solid white;margin-left:8px}
 dialog{border:0;padding:36px;width:min(420px,90%);color:inherit}
 dialog::backdrop{background:#0008}
 dialog button{margin-left:auto}
@@ -56,7 +51,7 @@ p{font-size:clamp(13px,3.55vw,18px);margin-top:7vw}.subtitle-text{font-size:inhe
 </header>
 <section><h1>Glasgow Based</h1><p class="subtitle"><span class="subtitle-text">Discover&nbsp;</span><em class="term-picker"><button id="term" type="button" aria-haspopup="menu" aria-expanded="false">startups</button><span id="term-menu" class="term-menu" role="menu" aria-label="Discover"><span role="none"><button type="button" role="menuitem" data-href="{{ '/startups.html' | relative_url }}">startups</button></span><span role="none"><button type="button" role="menuitem" data-href="{{ '/organisations/' | relative_url }}">organisations</button></span><span role="none"><button type="button" role="menuitem" data-href="{{ '/jobs/' | relative_url }}">jobs</button></span></span></em><span class="subtitle-text">&nbsp;in Glasgow</span></p></section>
 <canvas aria-hidden="true"></canvas>
-<footer><span>55.8642° N &nbsp; 4.2518° W</span><button id="control"><span id="count">01 / 03</span><span id="icon"></span></button></footer>
+<footer><span>55.8642° N &nbsp; 4.2518° W</span></footer>
 </main>
 <dialog><form method="dialog"><button>Close ×</button></form><h2>Glasgow Based</h2><p>A local guide to the people and companies shaping Glasgow, from mathematicians to startups and independent brands.</p></dialog>
 <script>
@@ -64,18 +59,16 @@ const words=[
  {label:'startups',href:'{{ '/startups.html' | relative_url }}'},
  {label:'organisations',href:'{{ '/organisations/' | relative_url }}'},
  {label:'jobs',href:'{{ '/jobs/' | relative_url }}'}
-],term=document.querySelector('#term'),menu=document.querySelector('#term-menu'),control=document.querySelector('#control'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+],term=document.querySelector('#term'),menu=document.querySelector('#term-menu'),motion=matchMedia('(prefers-reduced-motion: reduce)');
 let n=0,timer;
 function toggle(run){
  clearInterval(timer); timer=null;
- control.classList.toggle('stopped',!run);
- control.setAttribute('aria-label',run?'Pause rotation':'Play rotation');
  if(run)timer=setInterval(()=>{
- n=(n+1)%3;term.textContent=words[n].label;document.querySelector('#count').textContent='0'+(n+1)+' / 03';
+ n=(n+1)%3;term.textContent=words[n].label;
  if(!motion.matches){
  term.animate([{opacity:0,transform:'translateY(.25em)'},{opacity:1,transform:'none'}],{duration:450,easing:'ease-out'});
  }
- },3200)
+ },1000)
 }
 function openMenu(){
  toggle(false);menu.classList.add('open');term.setAttribute('aria-expanded','true');
@@ -84,6 +77,7 @@ function openMenu(){
 function closeMenu(returnFocus=false){
  menu.classList.remove('open');term.setAttribute('aria-expanded','false');
  if(returnFocus)term.focus({preventScroll:true});
+ toggle(true);
 }
 let suppressTermClick=false;
 term.onclick=()=>{
@@ -114,7 +108,7 @@ menu.addEventListener('keydown',event=>{
  }
 });
 document.addEventListener('click',event=>{if(!event.target.closest('.term-picker'))closeMenu()});
-toggle(!motion.matches);control.onclick=()=>toggle(!timer);motion.onchange=()=>toggle(!motion.matches);
+toggle(true);
 const c=document.querySelector('canvas'),ctx=c.getContext('2d');
 function render(){
  const scale=Math.min(devicePixelRatio,2),w=c.width=Math.round(c.clientWidth*scale),h=c.height=Math.round(c.clientHeight*scale);
