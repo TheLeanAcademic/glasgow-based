@@ -27,7 +27,7 @@ em{display:inline-block;font:italic 1.14em Georgia,'Times New Roman',serif;lette
 #term:hover,#term:focus-visible{text-decoration:underline;text-underline-offset:.08em}
 .term-menu{position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) translateY(-4px);z-index:5;min-width:max(190px,100%);margin:0;padding:6px;list-style:none;background:white;border:1px solid #111;border-radius:0;box-shadow:0 8px 24px #0002;opacity:0;visibility:hidden;transition:opacity 150ms ease,transform 150ms ease,visibility 150ms}
 .term-menu.open{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
-.term-menu li{display:block}
+.term-menu [role="none"]{display:block}
 .term-menu button{width:100%;justify-content:center;padding:10px 14px;font:italic 18px Georgia,'Times New Roman',serif;letter-spacing:-.025em;white-space:nowrap}
 .term-menu button:hover,.term-menu button:focus-visible{background:#101010;color:white}
 canvas{position:absolute;bottom:0;width:100%;height:39%;display:block}
@@ -54,7 +54,7 @@ p{font-size:clamp(13px,3.55vw,18px);margin-top:7vw}.subtitle-text{font-size:inhe
 <svg width="48" height="48" viewBox="-24 -24 48 48" aria-hidden="true"><g stroke="currentColor" stroke-width="4.5"><path id="star" d="M0 -24V24M-24 0H24"/><use href="#star" transform="rotate(22.5)"/><use href="#star" transform="rotate(45)"/><use href="#star" transform="rotate(67.5)"/></g></svg>
 <button onclick="document.querySelector('dialog').showModal()">About <svg width="15" height="15" viewBox="0 0 16 16"><path d="M2 14L14 2M3 2H14V13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
 </header>
-<section><h1>Glasgow Based</h1><p class="subtitle"><span class="subtitle-text">Discover&nbsp;</span><em class="term-picker"><button id="term" type="button" aria-haspopup="menu" aria-expanded="false">startups</button><ul id="term-menu" class="term-menu" role="menu" aria-label="Discover"><li role="none"><button type="button" role="menuitem" data-href="{{ '/startups.html' | relative_url }}">startups</button></li><li role="none"><button type="button" role="menuitem" data-href="{{ '/organisations/' | relative_url }}">organisations</button></li><li role="none"><button type="button" role="menuitem" data-href="{{ '/jobs/' | relative_url }}">jobs</button></li></ul></em><span class="subtitle-text">&nbsp;based in Glasgow</span></p></section>
+<section><h1>Glasgow Based</h1><p class="subtitle"><span class="subtitle-text">Discover&nbsp;</span><em class="term-picker"><button id="term" type="button" aria-haspopup="menu" aria-expanded="false">startups</button><span id="term-menu" class="term-menu" role="menu" aria-label="Discover"><span role="none"><button type="button" role="menuitem" data-href="{{ '/startups.html' | relative_url }}">startups</button></span><span role="none"><button type="button" role="menuitem" data-href="{{ '/organisations/' | relative_url }}">organisations</button></span><span role="none"><button type="button" role="menuitem" data-href="{{ '/jobs/' | relative_url }}">jobs</button></span></span></em><span class="subtitle-text">&nbsp;based in Glasgow</span></p></section>
 <canvas aria-hidden="true"></canvas>
 <footer><span>55.8642° N &nbsp; 4.2518° W</span><button id="control"><span id="count">01 / 03</span><span id="icon"></span></button></footer>
 </main>
