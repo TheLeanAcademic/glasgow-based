@@ -1,0 +1,2916 @@
+[
+
+
+  {
+    "org_id": "and-i",
+    "title": "&I",
+    "website": "https://www.strath.ac.uk/workwithus/strathclydeinspire/casestudies/mokshamenon-i/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Graham Hills Building, 50 Richmond Street","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software","wellbeing"],
+    "capabilities": ["stress-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/i-technologies-ltd","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/workwithus/strathclydeinspire/casestudies/mokshamenon-i/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "&amp;I Technologies developed Moai to help teams understand workplace stress and performance."
+  },
+
+  {
+    "org_id": "29-studios",
+    "title": "29 Studios",
+    "website": "https://www.youtube.com/channel/UC_Sojcrze7ZG9DyTl1j_tvQ",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"84 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design","media"],
+    "capabilities": ["video-production"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.youtube.com/channel/UC_Sojcrze7ZG9DyTl1j_tvQ","accessed":"2026-12-27"},{"url":"https://29studios.com/wp-content/uploads/2023/09/Thermofisher_29studios_pres.pdf#page=10","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "29 Studios combines design and technology to produce video for brands."
+  },
+
+  {
+    "org_id": "5pm",
+    "title": "5pm",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"38 Queen St","postcode":"G1 3DX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality","tourism"],
+    "capabilities": ["deal-distribution"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.5pm.co.uk/","accessed":"2026-12-27"},{"url":"https://find-and-update.company-information.service.gov.uk/company/SC200197/filing-history","accessed":"2026-12-27"},{"url":"https://news.stv.tv/scotland/donald-trump-among-those-owed-over-1m-by-collapsed-discount-voucher-site-5pm","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "5pm offered restaurant bookings and short breaks. Its operator entered administration in 2024."
+  },
+
+  {
+    "org_id": "acca",
+    "title": "ACCA",
+    "website": "https://www.accaglobal.com/",
+    "type": "membership-body",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 3BX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["accounting"],
+    "capabilities": ["professional-qualifications"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.accaglobal.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ACCA awards accountancy qualifications and supports professional accountants."
+  },
+
+  {
+    "org_id": "and-digital",
+    "title": "AND Digital",
+    "website": "https://www.and.digital/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["technology-consulting","skills-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.and.digital/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "AND Digital helps organisations build digital products and develop their engineering teams."
+  },
+
+  {
+    "org_id": "add-jam",
+    "title": "Add Jam",
+    "website": "https://addjam.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"84 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["web-development","mobile-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://addjam.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Add Jam builds web and mobile applications using Ruby on Rails and React Native."
+  },
+
+  {
+    "org_id": "adimo",
+    "title": "Adimo",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 104, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["ecommerce"],
+    "capabilities": ["grocery-commerce"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/adimo","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Adimo connected marketing campaigns to online grocery baskets. Its profile reports that operations have ceased."
+  },
+
+  {
+    "org_id": "aerial-digital",
+    "title": "Aerial Digital",
+    "website": "https://appdeveloperscotland.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["mobile-development","web-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://appdeveloperscotland.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Aerial Digital develops mobile apps and websites."
+  },
+
+  {
+    "org_id": "alba-bank",
+    "title": "Alba Bank",
+    "website": "https://www.albacoltd.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["banking"],
+    "capabilities": ["sme-lending"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.albacoltd.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Alba describes plans for a bank serving small businesses and states that it is not open for trading."
+  },
+
+  {
+    "org_id": "studio-and-then",
+    "title": "Andthen",
+    "website": "https://www.studioandthen.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Office 407, 60-64 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["futures-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.studioandthen.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Andthen uses design and research to help organisations explore possible futures."
+  },
+
+  {
+    "org_id": "appfutures",
+    "title": "AppFutures",
+    "website": "https://appfutures.co.uk/about/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"38 Queen St","postcode":"G1 3DX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["mobile-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://appfutures.co.uk/about/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "AppFutures designs and develops mobile applications."
+  },
+
+  {
+    "org_id": "arbnco",
+    "title": "Arbnco",
+    "website": "https://us.arbnco.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy","property"],
+    "capabilities": ["building-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://us.arbnco.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "arbnco provides software for assessing energy use and emissions in buildings."
+  },
+
+  {
+    "org_id": "astrazeneca",
+    "title": "AstraZeneca",
+    "website": "https://www.astrazeneca.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["pharmaceuticals"],
+    "capabilities": ["medicines-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.astrazeneca.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "AstraZeneca researches, develops and supplies medicines."
+  },
+
+  {
+    "org_id": "autorek",
+    "title": "AutoRek",
+    "website": "https://www.autorek.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["finance","software"],
+    "capabilities": ["reconciliation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.autorek.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "AutoRek automates financial data reconciliation and controls."
+  },
+
+  {
+    "org_id": "bvg-associates",
+    "title": "BVG Associates",
+    "website": "https://bvgassociates.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy"],
+    "capabilities": ["energy-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://bvgassociates.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "BVG Associates advises on wind energy markets, strategy and supply chains."
+  },
+
+  {
+    "org_id": "babcock",
+    "title": "Babcock",
+    "website": "https://www.babcockinternational.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering","defence"],
+    "capabilities": ["asset-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.babcockinternational.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Babcock provides engineering and support services for defence and critical assets."
+  },
+
+  {
+    "org_id": "bafta-scotland",
+    "title": "Bafta Scotland",
+    "website": "https://www.bafta.org/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"Suite 2F, Ingram House, 227 Ingram Street","postcode":"G2 1DA","city":"Glasgow","country":"Scotland"},
+    "sectors": ["media"],
+    "capabilities": ["talent-development","awards"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.bafta.org/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "BAFTA Scotland recognises Scottish screen work and supports people entering the industry."
+  },
+
+  {
+    "org_id": "bar-91",
+    "title": "Bar 91",
+    "website": "https://www.bar91.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"91 Candleriggs","postcode":"G1 1NP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service","bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.bar91.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Bar 91 serves food and drinks in the Merchant City."
+  },
+
+  {
+    "org_id": "barclays-campus",
+    "title": "Barclays Campus",
+    "website": "https://search.jobs.barclays/en/united-kingdom",
+    "type": "corporate-site",
+    "stage": null,
+    "location": {"address":"Barclays Clyde Place, 52 Clyde Pl","postcode":"G5 8AQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["banking"],
+    "capabilities": ["banking-operations"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/general-meeting-archive/Colleagues.pdf#page=7","accessed":"2026-12-27"},{"url":"https://search.jobs.barclays/en/united-kingdom","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Barclays brings technology and banking operations teams together at its Glasgow campus."
+  },
+
+  {
+    "org_id": "barclays-eagle-labs-glasgow",
+    "title": "Barclays Eagle Labs Glasgow",
+    "website": "https://www.glasgowcityinnovationdistrict.com/engagewithgcid/innovationhubs/barclayseaglelabs/",
+    "type": "programme",
+    "stage": null,
+    "location": {"address":"BECO Building, 58 Kingston St","postcode":"G5 8BP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["enterprise"],
+    "capabilities": ["founder-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.glasgowcityinnovationdistrict.com/engagewithgcid/innovationhubs/barclayseaglelabs/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Barclays Eagle Labs connects founders with workspace and business support."
+  },
+
+  {
+    "org_id": "bare-bones-chocolate",
+    "title": "Bare Bones Chocolate",
+    "website": "https://bareboneschocolate.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"7 Osborne Street","postcode":"G1 5QN","city":"Glasgow","country":"Scotland"},
+    "sectors": ["food"],
+    "capabilities": ["chocolate-making"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://bareboneschocolate.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Bare Bones makes small batches of chocolate from cocoa beans in Glasgow."
+  },
+
+  {
+    "org_id": "bellrock-technology",
+    "title": "Bellrock Technology",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Centrum Building, 38 Queen Street","postcode":"G1 3DX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["data-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/bellrock-technology-limited","accessed":"2026-12-27"},{"url":"https://www.nmis.scot/whats-happening/news/bellrock-technology-ltd-joins-afrc/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Bellrock Technology developed Lumen to put data analytics into use across businesses."
+  },
+
+  {
+    "org_id": "bitbloom",
+    "title": "Bitbloom",
+    "website": "https://bitbloom.tech/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Tontine, Suites 3&4, 1st Floor, 20 Trongate","postcode":"G1 5ES","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy","software"],
+    "capabilities": ["performance-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://bitbloom.tech/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Bitbloom makes software for analysing renewable energy asset performance."
+  },
+
+  {
+    "org_id": "blackarrow",
+    "title": "BlackArrow",
+    "website": "https://www.blackarrowgroup.io/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["finance","software"],
+    "capabilities": ["affordability-analysis"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.blackarrowgroup.io/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "BlackArrow offers tools for exploring personal finances and affordability."
+  },
+
+  {
+    "org_id": "blackford",
+    "title": "Blackford",
+    "website": "https://www.partnersand.com/resources/blackford-joins-partners-to-continue-growth-and-expand-client-service/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["insurance"],
+    "capabilities": ["insurance-broking"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.blackfordinsurance.com/","accessed":"2026-12-27"},{"url":"https://www.partnersand.com/resources/blackford-joins-partners-to-continue-growth-and-expand-client-service/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Blackford was a Glasgow insurance broker that joined Partners&amp;."
+  },
+
+  {
+    "org_id": "bounce-back-drinks",
+    "title": "Bounce Back Drinks",
+    "website": "https://bouncebackdrinks.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"1st Floor, 9 George Square","postcode":"G2 1QQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["beverages"],
+    "capabilities": ["drinks-production"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://bouncebackdrinks.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Bounce Back markets drinks focused on hydration and recovery."
+  },
+
+  {
+    "org_id": "braw-talent",
+    "title": "Braw Talent",
+    "website": "https://brawtalent.org/",
+    "type": "social-enterprise",
+    "stage": null,
+    "location": {"address":"Studio 117, South Block, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education","arts"],
+    "capabilities": ["creative-education"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://brawtalent.org/","accessed":"2026-12-27"},{"url":"https://find-and-update.company-information.service.gov.uk/company/SC628377","accessed":"2026-12-27"},{"url":"https://brawtalent.org/contact/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Braw Talent co-produces film, animation and visual art with communities."
+  },
+
+  {
+    "org_id": "brewdog-merchant-city",
+    "title": "BrewDog Merchant City",
+    "website": null,
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"99 Hutcheson St","postcode":"G1 1SN","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.tripadvisor.co.uk/Restaurant_Review-g186534-d8856177-Reviews-Brewdog_Glasgow_Merchant_City-Glasgow_Scotland.html","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "BrewDog operated a craft beer bar on Hutcheson Street. The venue is reported closed."
+  },
+
+  {
+    "org_id": "bridgeall",
+    "title": "Bridgeall",
+    "website": "https://www.bridgeall.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"George House, 50 George Square","postcode":"G2 1EH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["cloud-services","technology-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.bridgeall.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Bridgeall delivers Microsoft business applications and cloud services."
+  },
+
+  {
+    "org_id": "brodies",
+    "title": "Brodies",
+    "website": "https://brodies.com/contact/glasgow/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 3BX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["legal-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://brodies.com/contact/glasgow/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Brodies advises businesses and individuals on Scots and UK legal matters."
+  },
+
+  {
+    "org_id": "browns",
+    "title": "Browns",
+    "website": "https://www.browns-restaurants.co.uk/restaurants/scotlandandnorthernireland/glasgow/mainmenu",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"1 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service","bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.browns-restaurants.co.uk/restaurants/scotlandandnorthernireland/glasgow/mainmenu","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Browns operates a brasserie and bar on George Square."
+  },
+
+  {
+    "org_id": "buchanan-drive-digital",
+    "title": "Buchanan Drive Digital",
+    "website": "https://buchanandrive.digital/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Graham Hills Building, The Herald Building, 155 Albion Street","postcode":"G1 1RU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["ecommerce","software"],
+    "capabilities": ["web-development","ecommerce-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://buchanandrive.digital/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Buchanan Drive Digital builds WordPress websites and Shopify stores."
+  },
+
+  {
+    "org_id": "cafe-gandolfi",
+    "title": "Café Gandolfi",
+    "website": "https://www.cafegandolfi.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"64 Albion St","postcode":"G1 1NY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.cafegandolfi.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Café Gandolfi is a family-run restaurant in the Merchant City."
+  },
+
+  {
+    "org_id": "cmac",
+    "title": "Centre for Continuous Manufacturing Crystallisation (CMAC)",
+    "website": "https://www.cmac.ac.uk/",
+    "type": "research-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["manufacturing","pharmaceuticals"],
+    "capabilities": ["manufacturing-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.cmac.ac.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "CMAC brings researchers and industrial partners together to study continuous manufacturing and crystallisation."
+  },
+
+  {
+    "org_id": "censis",
+    "title": "Centre for Sensor and Imaging Systems (CENSIS)",
+    "website": "https://censis.tech/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["electronics"],
+    "capabilities": ["sensing","technology-transfer"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://censis.tech/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "CENSIS connected industry and researchers working on sensors, imaging and connected devices. Its successor is CENSIS Technology Solutions."
+  },
+
+  {
+    "org_id": "channel-4",
+    "title": "Channel 4",
+    "website": "https://careers.channel4.com/about-channel-4",
+    "type": "media-organisation",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["media"],
+    "capabilities": ["broadcasting","commissioning"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://annualreport.channel4.com/assets/downloads/spotlights/hughs-fish-fight/poster.pdf#page=9","accessed":"2026-12-27"},{"url":"https://careers.channel4.com/about-channel-4","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Channel 4 commissions programmes and distributes television and streaming content."
+  },
+
+  {
+    "org_id": "cisco",
+    "title": "Cisco",
+    "website": "https://www.cisco.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 100 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["technology"],
+    "capabilities": ["networking","cybersecurity"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.cisco.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Cisco supplies networking equipment, software and security products."
+  },
+
+  {
+    "org_id": "city-of-glasgow-college",
+    "title": "City of Glasgow College",
+    "website": "https://www.cityofglasgowcollege.ac.uk/",
+    "type": "education-provider",
+    "stage": null,
+    "location": {"address":"190 Cathedral St","postcode":"G4 0RF","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education"],
+    "capabilities": ["vocational-training"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.cityofglasgowcollege.ac.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "City of Glasgow College offers vocational courses and professional training."
+  },
+
+  {
+    "org_id": "clearsky-logic",
+    "title": "ClearSky Logic",
+    "website": "https://www.clearskylogic.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"South Block, 60-64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["software-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.clearskylogic.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ClearSky Logic builds software and provides engineering teams for digital projects."
+  },
+
+  {
+    "org_id": "collabor8te",
+    "title": "Collabor8te",
+    "website": "https://collabor8te.co.uk/",
+    "type": "workspace",
+    "stage": null,
+    "location": {"address":"22 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["property"],
+    "capabilities": ["coworking","meeting-rooms"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://collabor8te.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Collabor8te provides flexible desks and meeting rooms in central Glasgow."
+  },
+
+  {
+    "org_id": "collective-communities",
+    "title": "Collective Communities",
+    "website": "https://www.collectivecommunities.org.uk/",
+    "type": "social-enterprise",
+    "stage": null,
+    "location": {"address":"15 East Campbell Street","postcode":"G1 5DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["enterprise"],
+    "capabilities": ["founder-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.collectivecommunities.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Collective Communities helps underrepresented founders develop sustainable businesses."
+  },
+
+  {
+    "org_id": "connected-places-catapult",
+    "title": "Connected Places Catapult",
+    "website": "https://cp.catapult.org.uk/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["transport","urban-development"],
+    "capabilities": ["innovation-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://cp.catapult.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Connected Places Catapult supports innovation in transport, cities and the built environment."
+  },
+
+  {
+    "org_id": "copylab",
+    "title": "Copylab",
+    "website": "https://www.copylabgroup.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 102, 60 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing","finance"],
+    "capabilities": ["content-production"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.copylabgroup.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Copylab creates investment and marketing content for asset managers and financial services firms."
+  },
+
+  {
+    "org_id": "cushman-and-wakefield",
+    "title": "Cushman & Wakefield",
+    "website": "https://www.cushmanwakefield.com/en/united-kingdom/offices/glasgow",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["property"],
+    "capabilities": ["property-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.cushmanwakefield.com/en/united-kingdom/offices/glasgow","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Cushman &amp; Wakefield advises occupiers and investors on commercial property."
+  },
+
+  {
+    "org_id": "deepmatter",
+    "title": "Deepmatter",
+    "website": "https://www.deepmatter.io/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Centrum Building, 38 Queen Street","postcode":"G1 3DX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["chemistry","software"],
+    "capabilities": ["chemistry-informatics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.deepmatter.io/","accessed":"2026-12-27"},{"url":"https://www.prnewswire.co.uk/news-releases/chemai-ai-driven-digital-chemistry-pioneer-announces-strategic-rebrand-and-key-board-appointments-302317422.html","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "DeepMatter developed digital chemistry software and rebranded as ChemAI."
+  },
+
+  {
+    "org_id": "deloitte",
+    "title": "Deloitte",
+    "website": "https://www2.deloitte.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 3BX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["accounting"],
+    "capabilities": ["audit","tax-advice","consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www2.deloitte.com/","accessed":"2026-12-27"},{"url":"https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Technology/gx-insights-activated.pdf#page=9","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Deloitte provides audit, tax and business consulting services."
+  },
+
+  {
+    "org_id": "design-engineering-workshop",
+    "title": "Design Engineering Workshop",
+    "website": "https://www.designengineeringworkshop.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering"],
+    "capabilities": ["structural-engineering","civil-engineering"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.designengineeringworkshop.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Design Engineering Workshop provides structural and civil engineering design."
+  },
+
+  {
+    "org_id": "digital-health-and-care-innovation-centre",
+    "title": "Digital Health & Care Innovation Centre",
+    "website": "https://www.dhi-scotland.com/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Inovo Building, 122 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health","technology"],
+    "capabilities": ["innovation-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.dhi-scotland.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Digital Health &amp; Care Innovation Centre supports the development and adoption of digital services in health and care."
+  },
+
+  {
+    "org_id": "doppio-malto",
+    "title": "Doppio Malto",
+    "website": "https://www.doppiomalto.co.uk/restaurants/glasgow/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"7 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service","bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.doppiomalto.co.uk/restaurants/glasgow/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Doppio Malto pairs Italian dining with craft beer."
+  },
+
+  {
+    "org_id": "drygate-brewing",
+    "title": "Drygate Brewing",
+    "website": "https://www.drygate.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"85 DRYGATE","postcode":"G4 0UT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality","beverages"],
+    "capabilities": ["brewing","food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.drygate.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Drygate combines a working brewery with a bar and brasserie."
+  },
+
+  {
+    "org_id": "dxcover",
+    "title": "Dxcover",
+    "website": "https://www.dxcover.com/",
+    "type": "company",
+    "stage": "scaleup",
+    "location": {"address":"Royal College Building, 204 George Street","postcode":"G1 1XW","city":"Glasgow","country":"Scotland"},
+    "sectors": ["diagnostics"],
+    "capabilities": ["cancer-diagnostics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.dxcover.com/","accessed":"2026-12-27"},{"url":"https://dxcover.com/","accessed":"2026-12-27"},{"url":"https://glasgowcityregion.co.uk/what-we-do/lipf/local-innovation-partnerships-fund-the-projects/","accessed":"2026-12-27"},{"url":"https://dxcover.com/privacy-policy/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Dxcover develops blood tests for cancer detection using spectroscopy and data analysis."
+  },
+
+  {
+    "org_id": "enough",
+    "title": "ENOUGH",
+    "website": "https://www.enough-food.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Suite 4.1, 135 Buchanan Street","postcode":"G1 2JA","city":"Glasgow","country":"Scotland"},
+    "sectors": ["food"],
+    "capabilities": ["alternative-protein"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.enough-food.com/","accessed":"2026-12-27"},{"url":"https://www.enough-food.com/what-is-it","accessed":"2026-12-27"},{"url":"https://www.enough-food.com/team","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ENOUGH develops ABUNDA mycoprotein as an ingredient for food manufacturers."
+  },
+
+  {
+    "org_id": "esb-group",
+    "title": "ESB Group",
+    "website": "https://esb.ie/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy"],
+    "capabilities": ["energy-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://cdn.esb.ie/media/docs/default-source/smart-energy-services/esb-smart-energy-services-brochure-uk.pdf#page=2","accessed":"2026-12-27"},{"url":"https://esb.ie/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ESB Group works with larger organisations on energy efficiency and emissions reduction."
+  },
+
+  {
+    "org_id": "edify-part-of-soluis",
+    "title": "Edify part of Soluis",
+    "website": "https://www.edify.ac/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Virginia Court","postcode":"G1 1TS","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education","software"],
+    "capabilities": ["immersive-learning"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.edify.ac/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Edify helps educators and businesses create immersive learning experiences."
+  },
+
+  {
+    "org_id": "edrington",
+    "title": "Edrington",
+    "website": "https://www.edrington.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 3DN","city":"Glasgow","country":"Scotland"},
+    "sectors": ["beverages"],
+    "capabilities": ["spirits-production","brand-management"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.edrington.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Edrington makes and markets premium spirits including Scotch whisky."
+  },
+
+  {
+    "org_id": "el-santo",
+    "title": "El Santo",
+    "website": "https://www.elsanto.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"84 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service","bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.elsanto.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "El Santo serves Latin American food and cocktails on Miller Street."
+  },
+
+  {
+    "org_id": "electricity-supply-board",
+    "title": "Electricity Supply Board",
+    "website": "https://www.esbenergy.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 122 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy"],
+    "capabilities": ["energy-services"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.esbenergy.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ESB Energy is part of the ESB group and works on energy infrastructure and services in Britain."
+  },
+
+  {
+    "org_id": "energy-technology-partnership",
+    "title": "Energy Technology Partnership",
+    "website": "https://www.etp-scotland.ac.uk/",
+    "type": "research-network",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy"],
+    "capabilities": ["research-coordination"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.etp-scotland.ac.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Energy Technology Partnership connected Scottish energy researchers and industry. It joined SRPe to form SPEERI."
+  },
+
+  {
+    "org_id": "enjoy-the-air",
+    "title": "Enjoy The Air",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"48 W George St","postcode":"G2 1BP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["environment"],
+    "capabilities": ["air-quality-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ros.gov.uk/about/news/2022/geovation-cohort4-update","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Enjoy The Air proposed using environmental data to help cities improve air quality."
+  },
+
+  {
+    "org_id": "entrepreneurial-scotland",
+    "title": "Entrepreneurial Scotland",
+    "website": "https://www.entrepreneurialscotland.com/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"Strathclyde Business School, The University of Strathclyde, 199 Cathedral St","postcode":"G4 0QU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["enterprise"],
+    "capabilities": ["leadership-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.entrepreneurialscotland.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Entrepreneurial Scotland runs leadership programmes and international learning opportunities."
+  },
+
+  {
+    "org_id": "ernst-and-young",
+    "title": "Ernst & Young",
+    "website": "https://www.ey.com/en_uk",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"5 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["accounting"],
+    "capabilities": ["audit","tax-advice","consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ey.com/en_uk","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "EY provides assurance, tax and business advisory services."
+  },
+
+  {
+    "org_id": "european-space-agency-scotland",
+    "title": "European Space Agency (Scotland)",
+    "website": "https://www.esa.int/",
+    "type": "public-body",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["space"],
+    "capabilities": ["space-programmes"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.esa.int/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The European Space Agency coordinates space research, missions and technology programmes across member states."
+  },
+
+  {
+    "org_id": "we-are-everyone",
+    "title": "Everyone",
+    "website": "https://www.weareeveryone.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Floor 2 - North, 93 Candleriggs","postcode":"G1 1NP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["web-design","web-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.weareeveryone.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Everyone designs and develops websites and digital products."
+  },
+
+  {
+    "org_id": "flight-club-darts",
+    "title": "Flight Club Darts",
+    "website": "https://flightclubdarts.com/location-glasgow",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"32 North Frederick Street","postcode":"G1 2BS","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["social-gaming","bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://flightclubdarts.com/location-glasgow","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Flight Club combines group darts games with food and drinks."
+  },
+
+  {
+    "org_id": "form-digital",
+    "title": "Form Digital",
+    "website": "https://www.form-digital.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 118, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design","web-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.form-digital.com/","accessed":"2026-12-27"},{"url":"https://form-digital.com/latest/introducing-studio-form/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Form Digital designs brand identities and websites."
+  },
+
+  {
+    "org_id": "four-twenty-seven",
+    "title": "Four Twenty Seven",
+    "website": "https://www.0427.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 115, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.0427.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Fourtwentyseven offers brand and design consultancy."
+  },
+
+  {
+    "org_id": "fraunhofer-uk",
+    "title": "Fraunhofer UK",
+    "website": "https://www.fraunhofer.co.uk/",
+    "type": "research-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["photonics"],
+    "capabilities": ["applied-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.fraunhofer.co.uk/","accessed":"2026-12-27"},{"url":"https://www.fraunhofer.co.uk/en/FraunhoferUKResearchHome.html","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Fraunhofer UK carries out applied research, including photonics work with industrial partners in Glasgow."
+  },
+
+  {
+    "org_id": "freytag-anderson",
+    "title": "Freytag Anderson",
+    "website": "https://www.freytaganderson.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 106, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.freytaganderson.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Freytag Anderson creates brand identities and visual communications."
+  },
+
+  {
+    "org_id": "gmac-film",
+    "title": "GMAC Film",
+    "website": "https://www.gmacfilm.com/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"Trongate 103","postcode":"G1 5HD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["media"],
+    "capabilities": ["film-training"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.gmacfilm.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "GMAC Film provides training and routes into filmmaking for emerging talent."
+  },
+
+  {
+    "org_id": "gsk",
+    "title": "GSK",
+    "website": "https://www.gsk.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["pharmaceuticals"],
+    "capabilities": ["medicines-development","vaccine-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.gsk.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "GSK researches and supplies medicines and vaccines."
+  },
+
+  {
+    "org_id": "gin-71",
+    "title": "Gin 71",
+    "website": null,
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"No.4 Virginia Ct","postcode":"G1 1TN","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://camra.org.uk/pubs/gin-71-glasgow-195440","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Gin71 operated a gin bar in Virginia Court. CAMRA records the venue as closed."
+  },
+
+  {
+    "org_id": "glasgow-chamber-of-commerce",
+    "title": "Glasgow Chamber of Commerce",
+    "website": "https://www.glasgowchamberofcommerce.com/",
+    "type": "membership-body",
+    "stage": null,
+    "location": {"address":"30 George St","postcode":"G2 1EQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["enterprise"],
+    "capabilities": ["business-networking","trade-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.glasgowchamberofcommerce.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Glasgow Chamber of Commerce represents local businesses and supports trade and networking."
+  },
+
+  {
+    "org_id": "glasgow-city-council",
+    "title": "Glasgow City Council",
+    "website": "https://www.mygov.scot/organisations/glasgow-city-council",
+    "type": "public-body",
+    "stage": null,
+    "location": {"address":"82 George Square","postcode":"G2 1DU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["government"],
+    "capabilities": ["local-services"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.mygov.scot/organisations/glasgow-city-council","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Glasgow City Council delivers local services and oversees planning in the city."
+  },
+
+  {
+    "org_id": "glasgow-independent-studio",
+    "title": "Glasgow Independent Studio",
+    "website": null,
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"103 Trongate","postcode":"G1 5HD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts"],
+    "capabilities": ["artist-studios"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.oscr.org.uk/about-charities/search-the-register/charity-details?number=SC024900","accessed":"2026-12-27"},{"url":"https://find-and-update.company-information.service.gov.uk/company/SC166162","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Glasgow Independent Studio provides working space for visual artists at Trongate 103."
+  },
+
+  {
+    "org_id": "glasgow-life",
+    "title": "Glasgow Life",
+    "website": "https://www.glasgowlife.org.uk/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"38 Albion St","postcode":"G1 1LH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts","sport"],
+    "capabilities": ["cultural-programming","sports-services"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.glasgowlife.org.uk/","accessed":"2026-12-27"},{"url":"https://www.glasgowlife.org.uk/about-us","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Glasgow Life delivers cultural, library and sports services across the city."
+  },
+
+  {
+    "org_id": "glasgow-royal-infirmary",
+    "title": "Glasgow Royal Infirmary",
+    "website": "https://www.nhsggc.scot/hospitals-services/main-hospitals/glasgow-royal-infirmary/",
+    "type": "hospital",
+    "stage": null,
+    "location": {"address":"84 Castle St","postcode":"G4 0SF","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health"],
+    "capabilities": ["hospital-care"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.nhsggc.scot/hospitals-services/main-hospitals/glasgow-royal-infirmary/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Glasgow Royal Infirmary is an NHS hospital providing acute and specialist services."
+  },
+
+  {
+    "org_id": "good",
+    "title": "Good",
+    "website": "https://www.wearegood.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["brand-strategy"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.wearegood.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Good helps business-to-business companies define their positioning and brand strategy."
+  },
+
+  {
+    "org_id": "grant-murray",
+    "title": "Grant Murray",
+    "website": "https://www.grant-murray.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"30 Bell Street","postcode":"G1 1LG","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["architectural-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.grant-murray.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Grant Murray Architects is an architectural practice based on Bell Street."
+  },
+
+  {
+    "org_id": "grant-thornton",
+    "title": "Grant Thornton",
+    "website": "https://www.grantthornton.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 1DR","city":"Glasgow","country":"Scotland"},
+    "sectors": ["accounting"],
+    "capabilities": ["audit","tax-advice","consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.grantthornton.co.uk/","accessed":"2026-12-27"},{"url":"https://www.grantthornton.co.uk/about-us/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Grant Thornton provides audit, tax and advisory services."
+  },
+
+  {
+    "org_id": "graphical-house",
+    "title": "Graphical House",
+    "website": "https://www.graphicalhouse.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"53 King St","postcode":"G1 5RA","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design","brand-strategy"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.graphicalhouse.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Graphical House develops brand strategy and visual identities."
+  },
+
+  {
+    "org_id": "graven",
+    "title": "Graven",
+    "website": "https://www.graven.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"175 Albion St","postcode":"G1 1RU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["interior-design","brand-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.graven.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Graven designs interiors, spaces and visual identities."
+  },
+
+  {
+    "org_id": "gunnercooke-llp",
+    "title": "Gunnercooke LLP",
+    "website": "https://gunnercooke.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["legal-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://gunnercooke.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "gunnercooke provides legal and professional services through a network of partners."
+  },
+
+  {
+    "org_id": "haelo",
+    "title": "Haelo",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"227 Ingram St","postcode":"G1 1DA","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["compliance-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.digit.fyi/gcu-teams-up-with-haelo-for-anomaly-detection-app/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "HAELO worked with Glasgow Caledonian University on software for detecting anomalies and supporting regulatory compliance."
+  },
+
+  {
+    "org_id": "haus-collective",
+    "title": "Haus Collective",
+    "website": "https://www.haus-collective.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"30 Bell St","postcode":"G1 1LG","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["architectural-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.haus-collective.com/","accessed":"2026-12-27"},{"url":"https://www.haus-collective.com/contact/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "HAUS Collective is an architectural practice based on Bell Street."
+  },
+
+  {
+    "org_id": "high-value-manufacturing-catapult",
+    "title": "High Value Manufacturing Catapult",
+    "website": "https://hvm.catapult.org.uk/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["manufacturing"],
+    "capabilities": ["manufacturing-research","technology-transfer"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://hvm.catapult.org.uk/","accessed":"2026-12-27"},{"url":"https://hvm.catapult.org.uk/what-we-do/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The High Value Manufacturing Catapult helps manufacturers develop and adopt production technologies."
+  },
+
+  {
+    "org_id": "hoskins-architects",
+    "title": "Hoskins Architects",
+    "website": "https://www.hoskinsarchitects.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"South Block, 60-64 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["architectural-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.hoskinsarchitects.com/","accessed":"2026-12-27"},{"url":"https://www.hoskinsarchitects.com/en/about/tribute","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Hoskins Architects designs buildings and works on cultural and heritage projects."
+  },
+
+  {
+    "org_id": "huli",
+    "title": "Huli",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software","sport"],
+    "capabilities": ["route-planning"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.huli.life/","accessed":"2026-12-27"},{"url":"https://app.dealroom.co/companies/huli_1","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Huli developed digital tools for planning cycling routes."
+  },
+
+  {
+    "org_id": "hunter-centre-for-entrepreneurship",
+    "title": "Hunter Centre for Entrepreneurship",
+    "website": "https://www.strath.ac.uk/business/huntercentreforentrepreneurship/",
+    "type": "research-centre",
+    "stage": null,
+    "location": {"address":"Strathclyde Business School, The University of Strathclyde, 199 Cathedral St","postcode":"G4 0QU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["enterprise","education"],
+    "capabilities": ["entrepreneurship-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/business/huntercentreforentrepreneurship/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Hunter Centre teaches and researches entrepreneurship at the University of Strathclyde."
+  },
+
+  {
+    "org_id": "hypervine-io",
+    "title": "Hypervine.io",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"100 Queen Street","postcode":"G1 3ND","city":"Glasgow","country":"Scotland"},
+    "sectors": ["space","mining"],
+    "capabilities": ["satellite-analytics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://hypervine.io/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Hypervine used satellite data to map mineral resources. Its website states that the company has ceased trading."
+  },
+
+  {
+    "org_id": "ibm",
+    "title": "IBM",
+    "website": "https://www.ibm.com/consulting/strategy",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"2 W Regent St","postcode":"G2 1RW","city":"Glasgow","country":"Scotland"},
+    "sectors": ["technology"],
+    "capabilities": ["technology-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ibm.com/consulting/strategy","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "IBM advises organisations on business strategy and technology transformation."
+  },
+
+  {
+    "org_id": "iso-design",
+    "title": "ISO Design",
+    "website": "https://isodesign.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"65 Virginia St","postcode":"G1 1TS","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design","media"],
+    "capabilities": ["interactive-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://isodesign.co.uk/","accessed":"2026-12-27"},{"url":"https://isodesign.co.uk/profile","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ISO Design creates interactive installations and digital media for exhibitions."
+  },
+
+  {
+    "org_id": "ica",
+    "title": "Ica",
+    "website": "https://ica.studio/contact",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Merchant Exchange, 20 Bell Street","postcode":"G1 1LG","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture","hospitality"],
+    "capabilities": ["architectural-design","interior-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://ica.studio/contact","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Ica specialises in architecture and interiors for hotels and hospitality projects."
+  },
+
+  {
+    "org_id": "front-page",
+    "title": "Imaginary Friends",
+    "website": "https://imaginary-friends.studio/about/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["advertising","digital-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://clutch.co/profile/front-page","accessed":"2026-12-27"},{"url":"https://sprengthomson.com/new-strategy-and-new-name-for-award-winning-creative-agency-front-page-rebrands-as-imaginary-friends/","accessed":"2026-12-27"},{"url":"https://imaginary-friends.studio/about/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Imaginary Friends, formerly Front Page, provides creative strategy, design and digital services."
+  },
+
+  {
+    "org_id": "impact-arts-the-boardwalk",
+    "title": "Impact Arts and The Boardwalk",
+    "website": "https://www.theboardwalkglasgow.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"105 Brunswick St","postcode":"G1 1TF","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts"],
+    "capabilities": ["events","venue-hire"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.theboardwalkglasgow.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Impact Arts operates The Boardwalk as a venue for creative activities, meetings and events."
+  },
+
+  {
+    "org_id": "incremental-group",
+    "title": "Incremental Group",
+    "website": "https://incrementalgroup.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["technology"],
+    "capabilities": ["technology-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://incrementalgroup.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Incremental Group worked on Microsoft business systems and is now part of Telefónica Tech."
+  },
+
+  {
+    "org_id": "ibioic",
+    "title": "Industrial Biotechnology Innovation Centre (IBioIC)",
+    "website": "https://www.ibioic.com/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["biotechnology"],
+    "capabilities": ["innovation-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ibioic.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "IBioIC connects businesses and researchers working on industrial biotechnology."
+  },
+
+  {
+    "org_id": "ingram-architecture-and-design",
+    "title": "Ingram Architecture & Design",
+    "website": "https://www.ingramarchitecture.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Ingram House, 227 Ingram Street","postcode":"G1 1DA","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["architectural-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ingramarchitecture.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Ingram Architecture &amp; Design specialises in commercial building projects."
+  },
+
+  {
+    "org_id": "isio",
+    "title": "Isio",
+    "website": "https://www.isio.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["finance"],
+    "capabilities": ["pensions-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.isio.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Isio advises employers and trustees on pensions and employee benefits."
+  },
+
+  {
+    "org_id": "itison",
+    "title": "Itison",
+    "website": "https://www.itison.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Itison House, 29 Cochrane St","postcode":"G1 1HL","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality","ecommerce"],
+    "capabilities": ["deal-distribution","ticketing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.itison.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "itison offers local deals, gifts and event tickets."
+  },
+
+  {
+    "org_id": "jpmorganchase",
+    "title": "JPMorganChase",
+    "website": "https://www.jpmorganchase.com/about/technology/blog/jpmorgan-chase-opens-new-glasgow-office",
+    "type": "corporate-site",
+    "stage": null,
+    "location": {"address":"329 Argyle St","postcode":"G2 8LY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["banking","software"],
+    "capabilities": ["software-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.jpmorganchase.com/about/technology/blog/jpmorgan-chase-opens-new-glasgow-office","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "JPMorganChase’s Glasgow technology teams develop software for the group’s banking operations."
+  },
+
+  {
+    "org_id": "john-doe",
+    "title": "John Doe",
+    "website": "https://www.johndoehub.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Commonwealth House, Albion St","postcode":"G1 1LH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["public-relations"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.johndoehub.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "John Doe develops publicity and creative campaigns for brands."
+  },
+
+  {
+    "org_id": "katrick-technologies",
+    "title": "Katrick Technologies",
+    "website": "https://www.katricktechnologies.com/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy"],
+    "capabilities": ["wind-energy"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.katricktechnologies.com/","accessed":"2026-12-27"},{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtstories/katricktechnologies/","accessed":"2026-12-27"},{"url":"https://www.katricktechnologies.com/about","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Katrick Technologies develops wind energy systems for use in built environments."
+  },
+
+  {
+    "org_id": "lgc-health-translation",
+    "title": "LGC part of Centre for Advanced Measurement Research & Health Translation",
+    "website": "https://www.strath.ac.uk/research/centreforadvancedmeasurementresearchandhealthtranslation/",
+    "type": "research-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health","measurement"],
+    "capabilities": ["measurement-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/research/centreforadvancedmeasurementresearchandhealthtranslation/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "LGC and the University of Strathclyde collaborate on measurement science for healthcare at the centre."
+  },
+
+  {
+    "org_id": "la-vita",
+    "title": "La Vita",
+    "website": "https://lavitapizzeria.co.uk/george-square/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"161 Queen St","postcode":"G1 3BJ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://lavitapizzeria.co.uk/george-square/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "La Vita serves Italian food and pizza at George Square."
+  },
+
+  {
+    "org_id": "lawrie-ip",
+    "title": "Lawrie IP",
+    "website": "https://lawrie-ip.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Abbey House, 10 Bothwell Street","postcode":"G2 6LU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["patent-advice","trade-mark-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://lawrie-ip.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Lawrie provides patent and trade mark advice."
+  },
+
+  {
+    "org_id": "lean-ip",
+    "title": "Lean IP",
+    "website": "https://www.leanip.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9 George Square","postcode":"G2 1QQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["patent-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.leanip.co.uk/","accessed":"2026-12-27"},{"url":"https://www.leanip.co.uk/about-us/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Lean IP advises businesses on patents and intellectual property."
+  },
+
+  {
+    "org_id": "live-eco",
+    "title": "Live Eco",
+    "website": null,
+    "type": "social-enterprise",
+    "stage": null,
+    "location": {"address":"22 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy"],
+    "capabilities": ["energy-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://docs.planning.org.uk/20210702/75/QUQP8YBZKT700/f0fg0t68lgy8jo5s.pdf#page=12","accessed":"2026-12-27"},{"url":"https://find-and-update.company-information.service.gov.uk/company/SC604929","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "LiveEco CIC provided guidance on household renewable energy. Companies House records its dissolution in 2025."
+  },
+
+  {
+    "org_id": "lupovis",
+    "title": "Lupovis",
+    "website": "https://www.lupovis.io/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["cybersecurity"],
+    "capabilities": ["threat-intelligence"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.lupovis.io/","accessed":"2026-12-27"},{"url":"https://www.scotlandis.com/case-study-lupovis/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Lupovis provides threat intelligence based on observations of malicious activity."
+  },
+
+  {
+    "org_id": "m-squared",
+    "title": "M Squared",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["photonics"],
+    "capabilities": ["laser-systems"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.m2lasers.com/","accessed":"2026-12-27"},{"url":"https://interpath.com/media-hub/articles/update-administration-of-m-squared-lasers-limited/","accessed":"2026-12-27"},{"url":"https://novacene-photonics.com/about","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "M Squared developed precision lasers. Administrators sold its intellectual property and selected assets to Novacene Photonics."
+  },
+
+  {
+    "org_id": "made-by-crunch",
+    "title": "Made by Crunch",
+    "website": "https://www.madebycrunch.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 119","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["web-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.madebycrunch.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Made by Crunch builds digital products and websites using Umbraco."
+  },
+
+  {
+    "org_id": "maggie-mays",
+    "title": "Maggie Mays",
+    "website": "https://www.maggiemays.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"60 Trongate","postcode":"G1 5EP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["bar-service","live-music"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.maggiemays.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Maggie Mays hosts live music and serves food and drinks on Trongate."
+  },
+
+  {
+    "org_id": "maguires-agency",
+    "title": "Maguires Agency",
+    "website": "https://maguires.agency/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Social Hub, 15 Candleriggs","postcode":"G1 1TQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["brand-design","content-production"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://maguires.agency/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Maguires develops branding, visual design and content for clients."
+  },
+
+  {
+    "org_id": "many-studios",
+    "title": "Many Studios",
+    "website": "https://www.manystudios.co.uk/",
+    "type": "workspace",
+    "stage": null,
+    "location": {"address":"3 Ross Street","postcode":"G1 5AR","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts"],
+    "capabilities": ["artist-studios"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.manystudios.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Many Studios provides workspaces for creative practitioners in the east end of Glasgow."
+  },
+
+  {
+    "org_id": "material",
+    "title": "Material",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"20 South Frederick Street","postcode":"G1 1HJ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["advertising","brand-strategy"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.scottishdesignawards.com/2022/digital-media-website-design/material-website-2/index.html","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Material worked on brand partnerships and creative marketing campaigns."
+  },
+
+  {
+    "org_id": "mazars",
+    "title": "Mazars",
+    "website": "https://www.mazars.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 3DN","city":"Glasgow","country":"Scotland"},
+    "sectors": ["accounting"],
+    "capabilities": ["audit","tax-advice","consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.mazars.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Mazars now operates under the Forvis Mazars brand, offering audit, tax and advisory services."
+  },
+
+  {
+    "org_id": "merchant-city-mortgages",
+    "title": "Merchant City Mortgages",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"22 Montrose Street","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["finance"],
+    "capabilities": ["mortgage-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.merchantcitymortgages.co.uk/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/merchant-city-mortgages","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Merchant City Mortgages described its business as independent mortgage advice."
+  },
+
+  {
+    "org_id": "merchant-square",
+    "title": "Merchant Square",
+    "website": "https://www.merchantsquareglasgow.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"71 Albion St","postcode":"G1 1NY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["events","venue-hire"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.merchantsquareglasgow.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Merchant Square brings together bars, restaurants and events around a covered courtyard."
+  },
+
+  {
+    "org_id": "mharsanta",
+    "title": "Mharsanta",
+    "website": "https://www.mharsanta.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"26 Bell St","postcode":"G1 1LG","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service","events"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.mharsanta.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Mharsanta serves Scottish food and hosts private dining and tourism experiences."
+  },
+
+  {
+    "org_id": "microplate-dx",
+    "title": "Microplate Dx",
+    "website": "https://microplatedx.com/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"Royal College Building (RC534), 204 George Street","postcode":"G1 1XW","city":"Glasgow","country":"Scotland"},
+    "sectors": ["diagnostics"],
+    "capabilities": ["rapid-diagnostics"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://microplatedx.com/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/workwithus/strathclydeinspire/casestudies/stuarthannah-microplatedx/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/whystrathclyde/news/2023/strathclydediagnosticsspinoutvotedbeststart-upatentrepreneurawards/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Microplate Dx is a University of Strathclyde spinout developing rapid tests for antibiotic susceptibility."
+  },
+
+  {
+    "org_id": "munro-agency",
+    "title": "Munro Agency",
+    "website": "https://www.munro.agency/contact-us/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"22 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["digital-marketing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.munro.agency/contact-us/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Munro Agency helps businesses attract customers through digital marketing."
+  },
+
+  {
+    "org_id": "nq64",
+    "title": "NQ64",
+    "website": "https://nq64.co.uk/glasgow/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"11 Bell St","postcode":"G1 1NU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["social-gaming","bar-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://nq64.co.uk/glasgow/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "NQ64 combines arcade games and consoles with a bar."
+  },
+
+  {
+    "org_id": "ns-design",
+    "title": "NS Design",
+    "website": "https://www.nsdesign.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"22 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["digital-training"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.nsdesign.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "NSDesign trains teams in social media, digital marketing and the use of AI."
+  },
+
+  {
+    "org_id": "national-physical-laboratory",
+    "title": "National Physical Laboratory",
+    "website": "https://www.npl.co.uk/",
+    "type": "research-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["measurement"],
+    "capabilities": ["measurement-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.npl.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The National Physical Laboratory develops measurement standards and supports industry with measurement science."
+  },
+
+  {
+    "org_id": "neu",
+    "title": "Neu",
+    "website": "https://www.neu.studio/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"84 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["product-testing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.neu.studio/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Neu helps innovation teams test new product and service ideas in the market."
+  },
+
+  {
+    "org_id": "neurovlc",
+    "title": "NeuroVLC",
+    "website": "https://www.strath.ac.uk/workwithus/strathclydeinspire/casestudies/create-gaborvarkonyi/",
+    "type": "company",
+    "stage": "pre-spinout",
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["photonics","neuroscience"],
+    "capabilities": ["optical-communications"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/workwithus/strathclydeinspire/casestudies/create-gaborvarkonyi/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Strathclyde describes NeuroVLC as a pre-spinout exploring wireless optical links for neuroscience research."
+  },
+
+  {
+    "org_id": "neutral-wireless",
+    "title": "Neutral Wireless",
+    "website": "https://www.neutralwireless.com/about/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"1st Floor, 9 George Square","postcode":"G2 1QQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["telecommunications"],
+    "capabilities": ["private-networks"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.neutralwireless.com/about/","accessed":"2026-12-27"},{"url":"https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme/project-case-study-annex","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Neutral Wireless develops private mobile networks for applications including live broadcasting."
+  },
+
+  {
+    "org_id": "new-practice",
+    "title": "New Practice",
+    "website": "https://new-practice.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"3 Ross St","postcode":"G1 5AR","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["urban-design","community-engagement"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://new-practice.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "New Practice works with communities on the design of neighbourhoods and public places."
+  },
+
+  {
+    "org_id": "no-frames-ltd",
+    "title": "No Frames Ltd",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Graham Hills Building, 50 Richmond Street","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["digital-marketing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/noframes","accessed":"2026-12-27"},{"url":"https://find-and-update.company-information.service.gov.uk/company/SC634054","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "NoFrames Digital offers advertising and digital marketing services."
+  },
+
+  {
+    "org_id": "outlier",
+    "title": "OUTLIER",
+    "website": null,
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"38 London Rd","postcode":"G1 5NB","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["baking","coffee-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.theinfatuation.com/glasgow/reviews/outlier","accessed":"2026-12-27"},{"url":"https://ratings.food.gov.uk/business/1414897","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Outlier is a bakery and café on London Road."
+  },
+
+  {
+    "org_id": "ore-catapult",
+    "title": "Offshore Renewable Energy Catapult",
+    "website": "https://ore.catapult.org.uk/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy"],
+    "capabilities": ["offshore-energy-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://ore.catapult.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ORE Catapult supports testing and commercial development of offshore renewable energy technology."
+  },
+
+  {
+    "org_id": "ofgem",
+    "title": "Ofgem",
+    "website": "https://www.ofgem.gov.uk/",
+    "type": "public-body",
+    "stage": null,
+    "location": {"address":"Commonwealth House, Albion St","postcode":"G1 1LH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy"],
+    "capabilities": ["energy-regulation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ofgem.gov.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Ofgem regulates gas and electricity markets in Great Britain."
+  },
+
+  {
+    "org_id": "ohmedics",
+    "title": "Ohmedics",
+    "website": "https://www.ohmedics.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"50 Richmond St","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health"],
+    "capabilities": ["medical-devices"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.ohmedics.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Ohmedics develops bioelectronic devices for health and wellbeing."
+  },
+
+  {
+    "org_id": "p4p-creative",
+    "title": "P4P Creative",
+    "website": "https://p4pcreative.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"93 Candleriggs","postcode":"G1 1NP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["graphic-design","digital-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://p4pcreative.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "P4P Creative provides graphic and digital design services through an employee-owned agency."
+  },
+
+  {
+    "org_id": "pal-technologies",
+    "title": "PAL Technologies",
+    "website": "https://www.palt.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"107 Bell St","postcode":"G4 0TQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health","electronics"],
+    "capabilities": ["activity-monitoring"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.palt.com/","accessed":"2026-12-27"},{"url":"https://www.palt.com/about-us/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "PAL Technologies supplies activPAL devices for measuring physical activity and posture."
+  },
+
+  {
+    "org_id": "paesano-pizza",
+    "title": "Paesano Pizza",
+    "website": "https://paesanopizza.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"94 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://paesanopizza.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Paesano specialises in Neapolitan pizza."
+  },
+
+  {
+    "org_id": "page-park",
+    "title": "Page Park",
+    "website": "https://pagepark.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"20 James Morrison St","postcode":"G1 5PE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["architectural-design","conservation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://pagepark.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Page/Park designs buildings and works on the conservation of historic places."
+  },
+
+  {
+    "org_id": "panoramic",
+    "title": "Panoramic",
+    "website": "https://www.pgequity.com/",
+    "type": "investment-firm",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["finance"],
+    "capabilities": ["growth-capital","buyout-finance"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.pgequity.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Panoramic invests in UK businesses seeking growth capital or buyout funding."
+  },
+
+  {
+    "org_id": "pfizer",
+    "title": "Pfizer",
+    "website": "https://www.pfizer.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["pharmaceuticals"],
+    "capabilities": ["medicines-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.pfizer.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Pfizer develops and supplies medicines and vaccines."
+  },
+
+  {
+    "org_id": "piece",
+    "title": "Piece",
+    "website": "https://pieceglasgow.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"100 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://pieceglasgow.com/","accessed":"2026-12-27"},{"url":"https://pieceglasgow.com/home/look-get-ask/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Piece makes sandwiches and provides takeaway lunches."
+  },
+
+  {
+    "org_id": "pim-pam",
+    "title": "Pim Pam",
+    "website": "https://pim-pam.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 117, South Block","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design","art-direction"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://pim-pam.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Pim-Pam works on branding, campaigns, art direction and copywriting."
+  },
+
+  {
+    "org_id": "present-pal",
+    "title": "Present Pal",
+    "website": "https://presentpal.co.uk/",
+    "type": "product",
+    "stage": null,
+    "location": {"address":"South Block, 60-64 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education","software"],
+    "capabilities": ["presentation-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://presentpal.co.uk/","accessed":"2026-12-27"},{"url":"https://presentpal.co.uk/faqs","accessed":"2026-12-27"},{"url":"https://estendio.squarespace.com/s/QandABrief_June2019.pdf#page=1","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Present Pal is an Estendio presentation tool that provides prompts and rehearsal support for speakers."
+  },
+
+  {
+    "org_id": "pressure-profile-systems-inc",
+    "title": "Pressure Profile Systems Inc",
+    "website": "https://pressureprofile.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["electronics"],
+    "capabilities": ["pressure-mapping","tactile-sensing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://pressureprofile.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Pressure Profile Systems makes sensors that map contact pressure across surfaces."
+  },
+
+  {
+    "org_id": "riiot-digital",
+    "title": "RIIOT Digital",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"22 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software","education"],
+    "capabilities": ["immersive-learning"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.cbinsights.com/company/riiot-digital","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "RIIoT Digital has been described as developing immersive training and digital tools for industry."
+  },
+
+  {
+    "org_id": "rathbones",
+    "title": "Rathbones",
+    "website": "https://www.rathbones.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"50 George Sq","postcode":"G2 1EH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["finance"],
+    "capabilities": ["wealth-management"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.rathbones.com/","accessed":"2026-12-27"},{"url":"https://www.rathbones.com/en-gb/wealth-management/about-us/offices/glasgow?page=0","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Rathbones manages investments and provides financial planning."
+  },
+
+  {
+    "org_id": "revive-eco",
+    "title": "Revive Eco",
+    "website": "https://revive-eco.com/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"50 Richmond St","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["circular-economy","materials"],
+    "capabilities": ["waste-valorisation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://revive-eco.com/","accessed":"2026-12-27"},{"url":"https://www.scottish-enterprise.com/insights-and-events/insights/how-revive-eco-scaled-from-game-changing-idea-to-global-potential","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Revive Eco turns used coffee grounds into ingredients that can replace palm-derived materials."
+  },
+
+  {
+    "org_id": "rolls-royce-university-technology-centre",
+    "title": "Rolls-Royce University Technology Centre",
+    "website": "https://www.strath.ac.uk/research/subjects/electronicelectricalengineering/instituteforenergyenvironment/industryengagementresearchcentres/rolls-royceuniversitytechnologycentre/",
+    "type": "research-centre",
+    "stage": null,
+    "location": {"address":"16 Richmond Street","postcode":"G1 1XQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering"],
+    "capabilities": ["electrical-power-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/research/subjects/electronicelectricalengineering/instituteforenergyenvironment/industryengagementresearchcentres/rolls-royceuniversitytechnologycentre/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Strathclyde Rolls-Royce centre studies electrical power systems for transport applications."
+  },
+
+  {
+    "org_id": "royal-academy-of-engineering-enterprise-hub",
+    "title": "Royal Academy of Engineering Enterprise Hub",
+    "website": "https://enterprisehub.raeng.org.uk/scotland",
+    "type": "programme",
+    "stage": null,
+    "location": {"address":"40 George St","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering","enterprise"],
+    "capabilities": ["founder-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://enterprisehub.raeng.org.uk/scotland","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Royal Academy of Engineering’s Enterprise Hub supports founders commercialising engineering ideas."
+  },
+
+  {
+    "org_id": "samh",
+    "title": "SAMH",
+    "website": "https://www.samh.org.uk/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"Brunswick House, 51 Wilson Street","postcode":"G1 1UZ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health"],
+    "capabilities": ["mental-health-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.samh.org.uk/","accessed":"2026-12-27"},{"url":"https://www.samh.org.uk/about-us","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "SAMH provides community mental health services and campaigns across Scotland."
+  },
+
+  {
+    "org_id": "sanna-mac",
+    "title": "Sanna Mac",
+    "website": "https://sannamac.co/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 117, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://sannamac.co/","accessed":"2026-12-27"},{"url":"https://sannamac.co/studio","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Sanna Mac develops brand identities and visual communications."
+  },
+
+  {
+    "org_id": "santa-lucia",
+    "title": "Santa Lucia",
+    "website": "https://www.santaluciaglasgow.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"68 Ingram Street","postcode":"G1 1EX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.santaluciaglasgow.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Santa Lucia operates Italian restaurants including a venue on Ingram Street."
+  },
+
+  {
+    "org_id": "satellite-applications-catapult",
+    "title": "Satellite Applications Catapult",
+    "website": "https://sa.catapult.org.uk/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["space"],
+    "capabilities": ["innovation-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://sa.catapult.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Satellite Applications Catapult helps organisations develop commercial applications of satellite technology."
+  },
+
+  {
+    "org_id": "scarinish",
+    "title": "Scarinish",
+    "website": "https://scarinishstudio.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"3 Ross St","postcode":"G1 5AR","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["interior-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://scarinishstudio.com/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/scarinish","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Scarinish designs interiors for hospitality businesses."
+  },
+
+  {
+    "org_id": "scintilla-ip",
+    "title": "Scintilla IP",
+    "website": "https://www.scintilla-ip.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"38 Queen St","postcode":"G1 3DX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["patent-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.scintilla-ip.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Scintilla advises on UK and European patents."
+  },
+
+  {
+    "org_id": "scotland-in-space",
+    "title": "Scotland in Space",
+    "website": null,
+    "type": null,
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["space"],
+    "capabilities": [],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The district map places Scotland in Space at the Technology and Innovation Centre. Its remit remains unconfirmed."
+  },
+
+  {
+    "org_id": "scottish-chambers-of-commerce",
+    "title": "Scottish Chambers of Commerce",
+    "website": "https://www.scottishchambers.org.uk/",
+    "type": "membership-body",
+    "stage": null,
+    "location": {"address":"199 Cathedral Street","postcode":"G4 0QU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["enterprise"],
+    "capabilities": ["business-networking","policy-advocacy"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.scottishchambers.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Scottish Chambers of Commerce represents a network of local chambers across Scotland."
+  },
+
+  {
+    "org_id": "scottish-civic-trust",
+    "title": "Scottish Civic Trust",
+    "website": "https://www.scottishcivictrust.org.uk/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"42 Miller Street","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["heritage"],
+    "capabilities": ["conservation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.scottishcivictrust.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Scottish Civic Trust supports communities working to protect and celebrate built heritage."
+  },
+
+  {
+    "org_id": "scvo",
+    "title": "Scottish Council for Voluntary Organisations (SCVO)",
+    "website": "https://scvo.scot/",
+    "type": "membership-body",
+    "stage": null,
+    "location": {"address":"51 Wilson Street","postcode":"G1 1UZ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["voluntary-sector"],
+    "capabilities": ["organisational-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://scvo.scot/","accessed":"2026-12-27"},{"url":"https://scvo.scot/membership/eligibility","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "SCVO represents and supports voluntary organisations in Scotland."
+  },
+
+  {
+    "org_id": "srpe",
+    "title": "Scottish Research Partnerships in Engineering (SRPe)",
+    "website": "https://www.srpe.ac.uk/",
+    "type": "research-network",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering"],
+    "capabilities": ["research-coordination"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.srpe.ac.uk/","accessed":"2026-12-27"},{"url":"https://www.etp-scotland.ac.uk/","accessed":"2026-12-27"},{"url":"https://www.srpe.ac.uk/about-srpe","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "SRPe coordinated engineering research across Scottish universities and joined ETP to form SPEERI."
+  },
+
+  {
+    "org_id": "scran",
+    "title": "Scran",
+    "website": "https://scranandroadie.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"239 London Rd","postcode":"G40 1PE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://scranandroadie.co.uk/about/","accessed":"2026-12-27"},{"url":"https://scranandroadie.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Scran developed a Glasgow brunch menu using Scottish ingredients. The business now trades as Scran + Roadie."
+  },
+
+  {
+    "org_id": "screen-in-3d",
+    "title": "Screen in 3D",
+    "website": "https://screenin3d.com/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["biotechnology"],
+    "capabilities": ["drug-screening"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://screenin3d.com/","accessed":"2026-12-27"},{"url":"https://screenin3d.com/services/","accessed":"2026-12-27"},{"url":"https://www.biotechniques.com/company-news/novel-assay-platform-for-3d-microfluidic-cancer-research/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "ScreenIn3D develops technology for assessing therapies using small three-dimensional disease models."
+  },
+
+  {
+    "org_id": "screenmedia",
+    "title": "Screenmedia",
+    "website": "https://www.screenmedia.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["product-design","software-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.screenmedia.co.uk/","accessed":"2026-12-27"},{"url":"https://www.screenmedia.co.uk/case-studies/spt-travel-diary","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Screenmedia was a digital product agency acquired by Waracle in 2024."
+  },
+
+  {
+    "org_id": "shoosmiths",
+    "title": "Shoosmiths",
+    "website": "https://www.shoosmiths.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["legal-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.shoosmiths.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Shoosmiths advises businesses on corporate transactions and other legal matters."
+  },
+
+  {
+    "org_id": "simologics-ltd",
+    "title": "SiMologics Ltd",
+    "website": "https://www.simologics.co.uk/",
+    "type": "company",
+    "stage": "startup",
+    "location": {"address":"Graham Hills Building, 50 Richmond Street","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["biotechnology"],
+    "capabilities": ["therapeutics-research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.simologics.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "SiMologics develops technologies for targeted cancer therapies."
+  },
+
+  {
+    "org_id": "singl-end-merchant-city",
+    "title": "Singl-end Merchant City",
+    "website": "https://thesingl-end.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"15 John St","postcode":"G1 1HP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["baking","food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://thesingl-end.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Singl-end combines a bakehouse with a café serving brunch in the Merchant City."
+  },
+
+  {
+    "org_id": "six-by-nico",
+    "title": "Six by Nico",
+    "website": "https://www.sixbynico.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"64 Albion Street","postcode":"G1 1NY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.sixbynico.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Six by Nico offers changing themed tasting menus."
+  },
+
+  {
+    "org_id": "skills-development-scotland",
+    "title": "Skills Development Scotland",
+    "website": "https://www.skillsdevelopmentscotland.co.uk/what-we-do/scotlands-career-service/our-customer-contact-centre",
+    "type": "public-body",
+    "stage": null,
+    "location": {"address":"Monteith House, 11 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education"],
+    "capabilities": ["careers-support","skills-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.skillsdevelopmentscotland.co.uk/what-we-do/scotlands-career-service/our-customer-contact-centre","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Skills Development Scotland provides careers guidance and supports apprenticeships and workforce development."
+  },
+
+  {
+    "org_id": "smartest-energy",
+    "title": "Smartest Energy",
+    "website": "https://www.smartestenergy.com/en_gb/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9 George Square","postcode":"G2 1QQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy"],
+    "capabilities": ["electricity-supply","energy-trading"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.smartestenergy.com/en_gb/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "SmartestEnergy buys power from generators and supplies electricity to businesses."
+  },
+
+  {
+    "org_id": "social-value-lab",
+    "title": "Social Value Lab",
+    "website": "https://www.socialvaluelab.org.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Studio 222, 60 Osborne St","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["voluntary-sector"],
+    "capabilities": ["impact-evaluation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.socialvaluelab.org.uk/","accessed":"2026-12-27"},{"url":"https://socialvaluelab.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Social Value Lab helps organisations plan, measure and report their social impact."
+  },
+
+  {
+    "org_id": "soluis",
+    "title": "Soluis",
+    "website": "https://www.soluis.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Virginia Court","postcode":"G1 1TS","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design","software"],
+    "capabilities": ["visualisation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.soluis.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Soluis produces digital visualisations and immersive experiences for proposed spaces and developments."
+  },
+
+  {
+    "org_id": "south-block",
+    "title": "South Block",
+    "website": "https://waspsstudios.org.uk/creative-office-spaces/flagship-space-for-the-creative-industries-available-from-april-at-south-block-glasgow/",
+    "type": "workspace",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts"],
+    "capabilities": ["artist-studios","coworking"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://waspsstudios.org.uk/creative-office-spaces/flagship-space-for-the-creative-industries-available-from-april-at-south-block-glasgow/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "South Block is a Wasps workspace for artists, designers and creative businesses."
+  },
+
+  {
+    "org_id": "spartan-solutions",
+    "title": "Spartan Solutions",
+    "website": "https://www.spartansolutions.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["equipment-management"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.spartansolutions.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Spartan Solutions makes PHALANX software for dispatch, returns and servicing in equipment hire businesses."
+  },
+
+  {
+    "org_id": "spitfire-espresso",
+    "title": "Spitfire Espresso",
+    "website": "https://www.spitfireespresso.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"124 Candleriggs","postcode":"G1 1NP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["coffee-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.spitfireespresso.com/","accessed":"2026-12-27"},{"url":"https://spitfireespresso.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Spitfire started as a Glasgow espresso bar and expanded into coffee roasting."
+  },
+
+  {
+    "org_id": "spreng-thomson",
+    "title": "Spreng Thomson",
+    "website": "https://sprengthomson.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"155 Albion St","postcode":"G1 1RU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["public-relations"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://sprengthomson.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Spreng Thomson advises clients on communications and media relations."
+  },
+
+  {
+    "org_id": "stantec",
+    "title": "Stantec",
+    "website": "https://www.stantec.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9 George Square","postcode":"G2 1DY","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering"],
+    "capabilities": ["civil-engineering","planning"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.stantec.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Stantec provides design, engineering and planning for infrastructure and development projects."
+  },
+
+  {
+    "org_id": "statkraft",
+    "title": "Statkraft",
+    "website": "https://www.statkraft.co.uk/about-statkraft-uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose Street","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy"],
+    "capabilities": ["power-generation"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.statkraft.co.uk/newsroom/2023/sustainable-glasgow-office/","accessed":"2026-12-27"},{"url":"https://www.statkraft.co.uk/about-statkraft-uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Statkraft develops and operates renewable power projects."
+  },
+
+  {
+    "org_id": "strathclyde-business-school",
+    "title": "Strathclyde Business School",
+    "website": "https://www.strath.ac.uk/business/",
+    "type": "university-school",
+    "stage": null,
+    "location": {"address":"199 Cathedral Street","postcode":"G4 0QU","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education"],
+    "capabilities": ["business-education"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/business/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Strathclyde Business School offers management education and conducts business research at the university."
+  },
+
+  {
+    "org_id": "stryker",
+    "title": "Stryker",
+    "website": "https://www.stryker.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["health"],
+    "capabilities": ["medical-devices"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.stryker.com/","accessed":"2026-12-27"},{"url":"https://www.stryker.com/gb/en/about.html","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Stryker supplies medical equipment and surgical technologies."
+  },
+
+  {
+    "org_id": "stuco-design",
+    "title": "Stuco Design",
+    "website": "https://www.stucodesign.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["exhibition-design","interior-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.stucodesign.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "STUCO designs exhibitions and interiors for heritage and cultural organisations."
+  },
+
+  {
+    "org_id": "student-loans-company",
+    "title": "Student Loans Company",
+    "website": "https://www.gov.uk/government/organisations/student-loans-company/about",
+    "type": "public-body",
+    "stage": null,
+    "location": {"address":"10 Clyde Place","postcode":"G5 8DF","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education","finance"],
+    "capabilities": ["student-finance"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.gov.uk/government/organisations/student-loans-company/about","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Student Loans Company administers student loans and grants across the UK."
+  },
+
+  {
+    "org_id": "synaptec",
+    "title": "Synaptec",
+    "website": "https://synapt.ec/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"204 George St","postcode":"G1 1XW","city":"Glasgow","country":"Scotland"},
+    "sectors": ["energy","photonics"],
+    "capabilities": ["optical-sensing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://synapt.ec/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Synaptec develops fibre-optic sensing systems to monitor and protect electricity networks."
+  },
+
+  {
+    "org_id": "tlt",
+    "title": "TLT",
+    "website": "https://www.tlt.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"9th Floor, Cadworks, 41 W Campbell St","postcode":"G2 6SE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["legal"],
+    "capabilities": ["legal-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.tlt.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "TLT provides legal advice to businesses and public sector organisations."
+  },
+
+  {
+    "org_id": "tangent-graphic",
+    "title": "Tangent Graphic",
+    "website": "https://tangentgraphic.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"84 Miller St","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["design"],
+    "capabilities": ["brand-design","copywriting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://tangentgraphic.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Tangent combines brand strategy, graphic design and copywriting."
+  },
+
+  {
+    "org_id": "technology-scotland",
+    "title": "Technology Scotland",
+    "website": "https://technologyscotland.scot/",
+    "type": "membership-body",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["technology"],
+    "capabilities": ["business-networking","policy-advocacy"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://technologyscotland.scot/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Technology Scotland represents technology companies through industry networks and policy work."
+  },
+
+  {
+    "org_id": "the-alchemist",
+    "title": "The Alchemist",
+    "website": "https://thealchemist.uk.com/venues/glasgow/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"Unit 2, George House, George Square","postcode":"G2 1EH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["bar-service","food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://thealchemist.uk.com/venues/glasgow/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Alchemist serves cocktails and food at George Square."
+  },
+
+  {
+    "org_id": "the-data-lab",
+    "title": "The Data Lab",
+    "website": "https://www.thedatalab.com/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["technology"],
+    "capabilities": ["data-science","skills-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.thedatalab.com/","accessed":"2026-12-27"},{"url":"https://thedatalab.com/about-us/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Data Lab connects businesses, researchers and learners working in data science and AI."
+  },
+
+  {
+    "org_id": "the-drum",
+    "title": "The Drum",
+    "website": "https://www.thedrum.com/",
+    "type": "media-organisation",
+    "stage": null,
+    "location": {"address":"Mercat Building, 26 Gallowgate","postcode":"G1 5AB","city":"Glasgow","country":"Scotland"},
+    "sectors": ["media","marketing"],
+    "capabilities": ["publishing"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.thedrum.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Drum publishes news and analysis about advertising, marketing and media."
+  },
+
+  {
+    "org_id": "the-italian-kitchen",
+    "title": "The Italian Kitchen",
+    "website": "https://www.italian-kitchen.co.uk/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"64 Ingram St","postcode":"G1 1EX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.italian-kitchen.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Italian Kitchen serves Italian dishes in the Merchant City."
+  },
+
+  {
+    "org_id": "the-media-shop-scotland",
+    "title": "The Media Shop Scotland",
+    "website": "https://themediashop-scot.co.uk/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["marketing"],
+    "capabilities": ["media-planning","media-buying"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://themediashop-scot.co.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Media Shop Scotland plans and buys advertising across media channels."
+  },
+
+  {
+    "org_id": "renewables-consulting-group",
+    "title": "The Renewables Consulting Group",
+    "website": "https://www.erm.com/about/news/erm-acquires-specialist-renewables-consultancy-rcg/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["renewable-energy"],
+    "capabilities": ["energy-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://thinkrcg.com/","accessed":"2026-12-27"},{"url":"https://www.erm.com/about/news/erm-acquires-specialist-renewables-consultancy-rcg/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Renewables Consulting Group advised on renewable energy projects and was acquired by ERM."
+  },
+
+  {
+    "org_id": "the-scotland-5g-centre",
+    "title": "The Scotland 5G Centre",
+    "website": "https://scotland5gcentre.org/",
+    "type": "innovation-centre",
+    "stage": null,
+    "location": {"address":"Inovo Building, 121 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["telecommunications"],
+    "capabilities": ["innovation-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://scotland5gcentre.org/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Scotland 5G Centre supported mobile network trials. Its website reports that the centre and hubs cannot continue operating."
+  },
+
+  {
+    "org_id": "the-social-hub",
+    "title": "The Social Hub",
+    "website": "https://www.thesocialhub.co/glasgow/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"15 Candleriggs","postcode":"G1 1TQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality","property"],
+    "capabilities": ["accommodation","coworking"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.thesocialhub.co/glasgow/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Social Hub Glasgow combines hotel rooms, student accommodation and shared workspaces."
+  },
+
+  {
+    "org_id": "the-spiritualist",
+    "title": "The Spiritualist",
+    "website": "https://www.thespiritualistglasgow.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"62 Miller Street","postcode":"G1 1DT","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["bar-service","food-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.thespiritualistglasgow.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Spiritualist offers cocktails, dining and private events."
+  },
+
+  {
+    "org_id": "the-weir-group",
+    "title": "The Weir Group",
+    "website": "https://www.global.weir/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Technology and Innovation Centre, 99 George St","postcode":"G1 1RD","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering","mining"],
+    "capabilities": ["mining-equipment"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.global.weir/","accessed":"2026-12-27"},{"url":"https://www.global.weir/siteassets/pdfs/investors/agm/download-agm-notices/weir-agm-notice-of-meeting-2026.pdf#page=14","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Weir supplies equipment and engineering services to mining and minerals businesses."
+  },
+
+  {
+    "org_id": "threesixty-architecture",
+    "title": "Threesixty Architecture",
+    "website": "https://360architecture.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["architecture"],
+    "capabilities": ["architectural-design","urban-design"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://360architecture.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Threesixty Architecture designs buildings and works on town and city centre regeneration."
+  },
+
+  {
+    "org_id": "tinderbox",
+    "title": "Tinderbox",
+    "website": "https://tinderboxespresso.com/menu/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"118 Ingram St","postcode":"G1 1EJ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["coffee-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://tinderboxespresso.com/menu/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Tinderbox operates espresso bars serving coffee and food."
+  },
+
+  {
+    "org_id": "trades-house",
+    "title": "Trades House",
+    "website": "https://www.tradeshouse.org.uk/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"85 Glassford St","postcode":"G1 1UH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["heritage"],
+    "capabilities": ["charitable-support"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.tradeshouse.org.uk/","accessed":"2026-12-27"},{"url":"https://www.tradeshouse.org.uk/who-we-are/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Trades House of Glasgow supports local charities, education and traditional crafts."
+  },
+
+  {
+    "org_id": "traveltek",
+    "title": "Traveltek",
+    "website": "https://www.traveltek.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"38 Queen St","postcode":"G1 3DX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["tourism","software"],
+    "capabilities": ["booking-software"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.traveltek.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Traveltek provides software and APIs for travel sellers to search and book cruises."
+  },
+
+  {
+    "org_id": "tron-theatre",
+    "title": "Tron Theatre",
+    "website": "https://www.tron.co.uk/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"63 Trongate","postcode":"G1 5HB","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts"],
+    "capabilities": ["theatre-production"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.tron.co.uk/","accessed":"2026-12-27"},{"url":"https://www.tron.co.uk/about/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Tron Theatre produces and presents new plays and contemporary interpretations of classic works."
+  },
+
+  {
+    "org_id": "unbaggaged-ltd",
+    "title": "Unbaggaged Ltd",
+    "website": "https://unbaggaged.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Graham Hills Building, 50 Richmond Street","postcode":"G1 1XP","city":"Glasgow","country":"Scotland"},
+    "sectors": ["tourism","logistics"],
+    "capabilities": ["luggage-transfer"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://unbaggaged.com/","accessed":"2026-12-27"},{"url":"https://unbaggaged.com/about","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Unbaggaged collects, stores and delivers luggage for travellers."
+  },
+
+  {
+    "org_id": "university-of-strathclyde",
+    "title": "University of Strathclyde",
+    "website": "https://www.strath.ac.uk/",
+    "type": "university",
+    "stage": null,
+    "location": {"address":"16 Richmond Street","postcode":"G1 1XQ","city":"Glasgow","country":"Scotland"},
+    "sectors": ["education"],
+    "capabilities": ["higher-education","research"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.strath.ac.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The University of Strathclyde teaches undergraduate and postgraduate students and conducts research with industrial partners."
+  },
+
+  {
+    "org_id": "wsp",
+    "title": "WSP",
+    "website": "https://www.wsp.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"110 Queen St","postcode":"G1 3BX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering"],
+    "capabilities": ["engineering-consulting"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.wsp.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "WSP provides engineering and advisory services for buildings, transport and infrastructure."
+  },
+
+  {
+    "org_id": "wallace-whittle",
+    "title": "Wallace Whittle",
+    "website": "https://www.wallacewhittle.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"The Garment Factory, 10 Montrose St","postcode":"G1 1RE","city":"Glasgow","country":"Scotland"},
+    "sectors": ["engineering"],
+    "capabilities": ["building-services","sustainability-advice"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.wallacewhittle.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Wallace Whittle designs building services and advises on sustainability."
+  },
+
+  {
+    "org_id": "waracle",
+    "title": "Waracle",
+    "website": "https://waracle.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"4, 40 Love Loan, North Frederick Street","postcode":"G1 2BS","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software"],
+    "capabilities": ["product-design","software-development"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://waracle.com/","accessed":"2026-12-27"},{"url":"https://waracle.com/insights/news/waracle-acquires-glasgow-agency-screenmedia-in-major-growth-deal/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Waracle designs and builds digital products for organisations and acquired Screenmedia in 2024."
+  },
+
+  {
+    "org_id": "wasps-studios",
+    "title": "Wasps Studios",
+    "website": "https://www.waspsstudios.org.uk/",
+    "type": "nonprofit",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["arts"],
+    "capabilities": ["artist-studios"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.waspsstudios.org.uk/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Wasps provides studios and creative workspaces for artists and makers across Scotland."
+  },
+
+  {
+    "org_id": "wav-lab",
+    "title": "Wav Lab",
+    "website": null,
+    "type": "company",
+    "stage": null,
+    "location": {"address":"60 – 64 Osborne Street","postcode":"G1 5QH","city":"Glasgow","country":"Scotland"},
+    "sectors": ["media"],
+    "capabilities": ["sound-design","voice-production"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://uk.linkedin.com/company/wav-lab-ltd","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Wav Lab provides multilingual voice recording and sound design."
+  },
+
+  {
+    "org_id": "wilson-street-pantry",
+    "title": "Wilson Street Pantry",
+    "website": null,
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"6 Wilson St","postcode":"G1 1SS","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["food-service","coffee-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://ratings.food.gov.uk/business/747008/the-wilson-street-pantry-glasgow","accessed":"2026-12-27"},{"url":"https://hiddenscotland.com/listings/wilson-street-pantry","accessed":"2026-12-27"},{"url":"https://www.visitglasgow.com/explore-by-interest/outdoors-and-active/outdoor-eating-and-drinking","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "The Wilson Street Pantry is a Merchant City café and deli serving brunch."
+  },
+
+  {
+    "org_id": "yambay",
+    "title": "Yambay",
+    "website": "https://www.yambay.com/",
+    "type": "company",
+    "stage": null,
+    "location": {"address":"Suite 3E Ingram House, 227 Ingram Street","postcode":"G1 1DA","city":"Glasgow","country":"Scotland"},
+    "sectors": ["software","utilities"],
+    "capabilities": ["field-service-management"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.yambay.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "Yambay supplies software for coordinating field service work at utilities."
+  },
+
+  {
+    "org_id": "icafe",
+    "title": "iCafe",
+    "website": "https://www.icafe.uk.com/",
+    "type": "venue",
+    "stage": null,
+    "location": {"address":"72 Ingram St","postcode":"G1 1EX","city":"Glasgow","country":"Scotland"},
+    "sectors": ["hospitality"],
+    "capabilities": ["coffee-service"],
+    "sources": [{"url":"https://www.glasgowcityinnovationdistrict.com/aboutthedistrict/districtmap/","accessed":"2026-12-27"},{"url":"https://www.icafe.uk.com/","accessed":"2026-12-27"}],
+    "last_reviewed": "2026-12-27",
+    "overview": "iCafe combines coffee shops with internet access."
+  }
+
+]
