@@ -1,0 +1,19 @@
+title: Glasgow Based
+url: https://glasgowbased.org
+baseurl: ""
+
+collections:
+  organisations:
+    output: true
+    permalink: /organisations/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: organisations
+    values:
+      layout: organisation
+
+exclude:
+  - _templates
+  - README.md

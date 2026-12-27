@@ -1,3 +1,8 @@
+---
+layout: null
+title: Startups — Glasgow Based
+description: Explore Glasgow startups working in chemistry, clean energy, diagnostics, sensors, agriculture and photonics.
+---
 <!doctype html>
 <html lang="en-GB">
 <head>
@@ -50,25 +55,17 @@ i{display:inline;margin:0 0 0 10px;font-size:17px}
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 21 21 3M4 3h17v17" stroke="currentColor" stroke-width="1.7" fill="none"/></symbol>
 </svg>
 <header>
-<a class="brand" href="./index.html">
+<a class="brand" href="{{ '/' | relative_url }}">
 <svg viewBox="-24 -24 48 48" aria-hidden="true"><g stroke="currentColor" stroke-width="4.5"><path id="star" d="M0 -24V24M-24 0H24"/><use href="#star" transform="rotate(22.5)"/><use href="#star" transform="rotate(45)"/><use href="#star" transform="rotate(67.5)"/></g></svg>
 Glasgow Based</a>
-<a class="back" href="./index.html">← Home</a>
+<a class="back" href="{{ '/' | relative_url }}">← Home</a>
 </header>
 <main>
 <div class="title"><h1>Startups</h1><small>06 COMPANIES</small></div>
 <ol role="list">
 <li>
-  <a class="entry" href="https://www.chemify.io/">
-    <span class="number" aria-hidden="true">01</span>
-    <span><strong>Chemify</strong><i>Robotics</i></span>
-    <span class="copy">Builds robots and software that let chemists design and make new molecules.</span>
-    <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
-  </a>
-</li>
-<li>
   <a class="entry" href="https://clydehydrogen.com/">
-    <span class="number" aria-hidden="true">02</span>
+    <span class="number" aria-hidden="true">01</span>
     <span><strong>Clyde Hydrogen</strong><i>Clean energy</i></span>
     <span class="copy">Develops a way to produce high-pressure hydrogen by splitting water in two separate stages.</span>
     <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
@@ -76,7 +73,7 @@ Glasgow Based</a>
 </li>
 <li>
   <a class="entry" href="https://dxcover.com/">
-    <span class="number" aria-hidden="true">03</span>
+    <span class="number" aria-hidden="true">02</span>
     <span><strong>Dxcover</strong><i>Diagnostics</i></span>
     <span class="copy">Develops blood tests that use infrared light to look for early signs of cancer.</span>
     <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
@@ -84,7 +81,7 @@ Glasgow Based</a>
 </li>
 <li>
   <a class="entry" href="https://neuranics.com/">
-    <span class="number" aria-hidden="true">04</span>
+    <span class="number" aria-hidden="true">03</span>
     <span><strong>Neuranics</strong><i>Wearable technology</i></span>
     <span class="copy">Makes magnetic sensors that pick up tiny signals from muscles, turning hand gestures into digital controls.</span>
     <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
@@ -92,7 +89,7 @@ Glasgow Based</a>
 </li>
 <li>
   <a class="entry" href="https://solastabio.com/">
-    <span class="number" aria-hidden="true">05</span>
+    <span class="number" aria-hidden="true">04</span>
     <span><strong>SOLASTA Bio</strong><i>Agriculture</i></span>
     <span class="copy">Develops peptide-based sprays that target insect pests on crops.</span>
     <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
@@ -100,12 +97,25 @@ Glasgow Based</a>
 </li>
 <li>
   <a class="entry" href="https://www.vectorphotonics.co.uk/">
-    <span class="number" aria-hidden="true">06</span>
+    <span class="number" aria-hidden="true">05</span>
     <span><strong>Vector Photonics</strong><i>Semiconductors</i></span>
     <span class="copy">Designs semiconductor lasers that emit light through the surface of a chip.</span>
     <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
   </a>
 </li>
+{% assign startup_organisations = site.organisations | where: "stage", "startup" %}
+{% assign scaleup_organisations = site.organisations | where: "stage", "scaleup" %}
+{% assign startup_organisations = startup_organisations | concat: scaleup_organisations | sort: "title" %}
+{% for organisation in startup_organisations %}
+<li>
+  <a class="entry" href="{{ organisation.url | relative_url }}">
+    <span class="number" aria-hidden="true">{{ forloop.index | plus: 5 | prepend: '0' }}</span>
+    <span><strong>{{ organisation.title }}</strong>{% if organisation.sectors and organisation.sectors.size > 0 %}<i>{% include human-label.html value=organisation.sectors.first %}</i>{% endif %}</span>
+    <span class="copy">{{ organisation.content | strip_html | normalize_whitespace }}</span>
+    <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+  </a>
+</li>
+{% endfor %}
 </ol>
 </main>
 <footer><span>55.8642° N &nbsp; 4.2518° W</span><a href="#top">Back to top ↑</a></footer>

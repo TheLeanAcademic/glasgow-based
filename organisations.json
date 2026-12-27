@@ -1,0 +1,21 @@
+---
+layout: null
+---
+[
+{% assign organisations = site.organisations | sort: "title" %}
+{% for organisation in organisations %}
+  {
+    "org_id": {{ organisation.org_id | jsonify }},
+    "title": {{ organisation.title | jsonify }},
+    "website": {{ organisation.website | jsonify }},
+    "type": {{ organisation.type | jsonify }},
+    "stage": {{ organisation.stage | jsonify }},
+    "location": {{ organisation.location | jsonify }},
+    "sectors": {{ organisation.sectors | jsonify }},
+    "capabilities": {{ organisation.capabilities | jsonify }},
+    "sources": {{ organisation.sources | jsonify }},
+    "last_reviewed": {{ organisation.last_reviewed | jsonify }},
+    "overview": {{ organisation.content | strip_html | normalize_whitespace | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]

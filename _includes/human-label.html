@@ -1,0 +1,13 @@
+{%- assign label = include.value | replace: "-", " " -%}
+{%- assign lower = label | downcase -%}
+{%- case lower -%}
+  {%- when "ai" -%}AI
+  {%- when "dna" -%}DNA
+  {%- when "rna" -%}RNA
+  {%- when "uk" -%}UK
+  {%- when "r&d" -%}R&D
+  {%- when "gcu" -%}GCU
+  {%- when "gsa" -%}GSA
+  {%- when "rcs" -%}RCS
+  {%- else -%}{{ label | capitalize }}
+{%- endcase -%}
